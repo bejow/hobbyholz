@@ -8,6 +8,10 @@
   --color-light: #fff;
 }
 
+body {
+  background-color: #ffccaa;
+}
+
 img {
   border-radius: 4px;
 }
