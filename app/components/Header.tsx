@@ -8,6 +8,7 @@ import {
 import type {HeaderQuery, CartApiQueryFragment} from 'storefrontapi.generated';
 import {useAside} from '~/components/Aside';
 import {pageName} from '~/constants/strings';
+import appHeaderStyles from '../assets/css/AppHeader.module.css';
 
 interface HeaderProps {
   header: HeaderQuery;
@@ -26,7 +27,7 @@ export function Header({
 }: HeaderProps) {
   const {shop, menu} = header;
   return (
-    <header className="header">
+    <header className={`header ${appHeaderStyles.appHeader}`}>
       <NavLink prefetch="intent" to="/" style={activeLinkStyle} end>
         <strong>{pageName}</strong>
       </NavLink>
